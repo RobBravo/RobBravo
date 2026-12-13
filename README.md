@@ -1,7 +1,7 @@
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExemF6NWhxZmh6Ym55anIwajc3YWR4NW9qaDFzbWl1ajhid29pMW1udiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif" width=400 />
   <h1 align="center">Hi, I’m Roberto Bravo</h1>
-  <h3>Data Engineer | BI Specialist | Software Developer</h3>
+  <h3>Data Engineer | Banking BI | Software Developer</h3>
   <p>I build data pipelines and analytics solutions for banking. My independent work spans open data, local AI, and software for the web, desktop, and terminal.</p>
 </div>
 
@@ -15,7 +15,7 @@
 
 ### 🧠 Technical Expertise
 
-- **Data engineering and BI.** SQL and Python ETL, data normalization and deduplication, source traceability, and business reporting.
+- **Data engineering and BI.** SQL and Python ETL, data normalization and deduplication, source traceability, and business reporting. I’ve integrated official economic indicators from seven Central American countries and tracked the source of each figure.
 - **Local AI and developer tools.** Running language models with Ollama, building coding agents that inspect repositories and verify proposed changes, and packaging reusable workflows for coding assistants.
 - **Web and database development.** Building operational applications with PHP, MariaDB, and Docker, and publishing static sites with Eleventy, Markdown, HTML, CSS, and JavaScript.
 - **Desktop and system automation.** Developing Windows and Linux utilities with C#/.NET, WPF, and Rust, building Python CLI tools, and scripting workstation configuration and restoration.
