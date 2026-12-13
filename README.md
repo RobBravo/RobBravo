@@ -1,41 +1,28 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExemF6NWhxZmh6Ym55anIwajc3YWR4NW9qaDFzbWl1ajhid29pMW1udiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif" width=400 />
-  <h1 align="center">Hi, I´m Roberto Bravo</h1>
-  <h3>Data Scientist | BI Specialist | Python Architect
+# Roberto Bravo
 
-I'm a Data Scientist and Business Intelligence Specialist with a strong foundation in Software Engineering and Full Stack Development. My expertise lies in transforming complex data into actionable insights through advanced analytics, predictive modeling, and automated pipelines.
+**Ingeniero de datos y desarrollador de software · Managua, Nicaragua**
 
-Driven by curiosity and precision, I combine Python scripting, SQL mastery, and cloud-based tools to design solutions that optimize decision-making and business performance. Whether I'm building machine learning models or architecting data infrastructures, my focus is always on creating systems that are not just functional—but transformative.
+Trabajo en inteligencia de negocios para banca, donde desarrollo soluciones con SQL, BI y automatización de procesos de datos. En mis proyectos independientes construyo plataformas de datos abiertos, agentes de IA locales, aplicaciones web y herramientas de escritorio.
 
-Welcome to my world, where data meets design, and code becomes a catalyst for impact.</h3>
-</div>
+[robertbravo.com](https://robertbravo.com/) · [RobBravoTech en YouTube](https://www.youtube.com/@RobBravoTech)
 
+## Proyectos destacados
 
+| Proyecto | Qué hace | Tecnología |
+| --- | --- | --- |
+| [REIM](https://github.com/RobBravo/reim) | Plataforma de datos económicos de Centroamérica. Recopila y normaliza indicadores oficiales de siete países y registra la procedencia de cada cifra. | Python, ETL |
+| [PandaSamurai Code](https://github.com/RobBravo/PandaSamurai-Code) | Agente de programación local que inspecciona repositorios, propone cambios revisables y verifica su aplicación. Su MVP está orientado a Windows. | Python, Ollama, Qwen3.5-9B |
+| [WallpaperChanger](https://github.com/RobBravo/WallpaperChanger) · [Linux](https://github.com/RobBravo/WallpaperChangerforLinux) | Dos aplicaciones para automatizar la rotación de fondos. La versión de Windows permite configurarlos por monitor. La de Linux funciona con KDE Plasma, GNOME y XFCE. | C#/.NET, WPF, Rust |
+| [BlackZero DA](https://github.com/RobBravo/BlackZero-DA) | Descargador HTTP/HTTPS de terminal con uso interactivo y soporte para automatización. | Python, CLI |
+| [Phoenix Rig](https://github.com/RobBravo/phoenix-rig) | Captura la configuración de una estación Fedora KDE para facilitar su reconstrucción y restauración. | Fedora, KDE, shell |
+| [Modelo de simulación de trayectorias](https://github.com/RobBravo/trajectory-simulation-model) | Experimento numérico sobre una trayectoria de la Tierra a Marte bajo un modelo simplificado de la influencia gravitacional del Sol. | Python, NumPy, SciPy, Matplotlib |
 
----
+## Otros proyectos de desarrollo
 
-###  👨‍💻 About Me :
+- **Prospección comercial asistida por IA.** Pipeline para descubrir, normalizar, deduplicar, analizar y priorizar negocios con criterios de puntuación versionados.
+- **Aplicaciones web de gestión.** Software para operaciones de centros de atención y para gestionar clientes, proformas, facturas y pagos. PHP, MariaDB y Docker.
+- **Herramientas para agentes de código.** Desarrollo de habilidades portables y un instalador multiplataforma para Codex, Claude Code y OpenCode.
+- **Desarrollo de videojuegos.** Preproducción de un juego de estrategia 4X de ciencia ficción, con un núcleo de simulación que incluye investigación, exploración y colonización.
+- **Desarrollo web y publicación.** Sitio personal generado con Eleventy a partir de Markdown, con HTML, CSS y JavaScript en el navegador.
 
-- 🔭 I’m currently working as a Senior Business Intelligence Devs
-- 🌱 I’m currently Azure Data Engenieer Certification
-- 👯 I’m looking to collaborate on Python Projects
-- 👽 Ask me about SQL,Python,HTML,JavaScript
-- 🌐 My Website https://robertbravo.com/
-
-###  🔨 Languages and Tools:
-<div align="left">
-  <div>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-plain.svg" title="HTML" alt="HTML" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain.svg" title="CSS" alt="CSS" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-plain.svg" title="javascript" alt="javascript" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-plain.svg" title="Python" alt="Python" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original.svg" title="Anaconda" alt="Anaconda" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original.svg" title="jupyter" alt="jupyter" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/archlinux/archlinux-original.svg" title="arch" alt="arch" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/azure/azure-original.svg" title="azure" alt="azure" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/azuresqldatabase/azuresqldatabase-plain.svg" title="sql" alt="sql" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-plain.svg" title="git" alt="git" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/goland/goland-plain.svg" title="goland" alt="goland" width=40 height=40/>
-      <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vscode" alt="vscode" width=40 height=40/>
-  </div>  
-</div>
+**Temas de colaboración:** ingeniería de datos, IA local y herramientas para desarrolladores. Puedes encontrarme en [robertbravo.com](https://robertbravo.com/).
