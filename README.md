@@ -55,7 +55,7 @@
 
 **Indie games in development**
 
-- **NOETHELION: Human Ascendancy** — Science-fiction 4X strategy game focused on exploration, research, and colonization.
+- **Hominarch** — Science-fiction 4X strategy game focused on exploration, research, and colonization.
 - **Enoch: Ascending** — Single-player action RPG set in an antediluvian world inspired by the Book of Enoch.
 
 </details>
