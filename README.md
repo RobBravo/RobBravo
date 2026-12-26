@@ -2,7 +2,7 @@
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExemF6NWhxZmh6Ym55anIwajc3YWR4NW9qaDFzbWl1ajhid29pMW1udiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif" width=400 />
   <h1 align="center">Hi, I’m Roberto Bravo</h1>
   <h3>Data Engineer | Banking BI | Software Developer</h3>
-  <p>I build data pipelines and analytics solutions for banking. My independent work spans open data, local AI, and software for the web, desktop, and terminal.</p>
+  <p>I build data pipelines and analytics solutions for banking. I also build indie games and work on open data, local AI, and software for the web, desktop, and terminal.</p>
 </div>
 
 ---
@@ -19,7 +19,8 @@
 - **Local AI and developer tools.** Running language models with Ollama, building coding agents that inspect repositories and verify proposed changes, and packaging reusable workflows for coding assistants.
 - **Web and database development.** Building operational applications with PHP, MariaDB, and Docker, and publishing static sites with Eleventy, Markdown, HTML, CSS, and JavaScript.
 - **Desktop and system automation.** Developing Windows and Linux utilities with C#/.NET, WPF, and Rust, building Python CLI tools, and scripting workstation configuration and restoration.
-- **Modeling and simulation.** Numerical simulation and visualization with NumPy, SciPy, and Matplotlib, and systems design for strategy games.
+- **Modeling and simulation.** Numerical simulation and visualization with NumPy, SciPy, and Matplotlib.
+- **Game development.** Gameplay systems design, prototyping, and worldbuilding for strategy games and action RPGs.
 
 ### 🔨 Languages and Tools
 
@@ -51,5 +52,10 @@
 - [BlackZero DA](https://github.com/RobBravo/BlackZero-DA)
 - [Phoenix Rig](https://github.com/RobBravo/phoenix-rig)
 - [Trajectory Simulation Model](https://github.com/RobBravo/trajectory-simulation-model)
+
+**Indie games in development**
+
+- **NOETHELION: Human Ascendancy** — Science-fiction 4X strategy game focused on exploration, research, and colonization.
+- **Enoch: Ascending** — Single-player action RPG set in an antediluvian world inspired by the Book of Enoch.
 
 </details>
